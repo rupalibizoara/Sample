@@ -8,7 +8,7 @@ public class Bebo {
 
 	@PostMapping("/Hi-bebo")
 	public String Hello() {
-		return "i am love";
+		return "i am rupali";
 		
 	}
 }
